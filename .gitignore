@@ -1,0 +1,14 @@
+# ESPHome build artefacts
+.esphome/
+
+# Credentials
+secrets.yaml
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS noise
+Thumbs.db
+desktop.ini
