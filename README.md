@@ -6,6 +6,10 @@ speaker using **Sendspin**, the synchronised multi-room protocol in MA.
 
 Music only. The wake-word / TTS variant is phase 2 (see the bottom).
 
+![Music Assistant playing a SomaFM station to the reSpeaker 44mm speaker](screenshot.jpg)
+
+*Music Assistant playing a SomaFM station to **reSpeaker 44mm** over Sendspin — the active player is selected at the bottom right.*
+
 📖 **New here? Follow the step-by-step [INSTALL.md](INSTALL.md)** — hardware,
 the required 48 kHz XVF3800 firmware, ESPHome flashing, Home Assistant and
 Music Assistant setup, multi-room and troubleshooting.
@@ -15,6 +19,7 @@ Music Assistant setup, multi-room and troubleshooting.
 | File | Purpose |
 | --- | --- |
 | `INSTALL.md` | Complete installation guide (start here) |
+| `screenshot.jpg` | Music Assistant playing to the reSpeaker 44mm over Sendspin |
 | `respk44-media-player.yaml` | Device configuration (single file, no packages) |
 | `respk44-media-player-pi.yaml` | Same config for the HA ESPHome add-on: components pulled from GitHub, credentials inline as `CHANGE_ME` placeholders, no `components/` to copy |
 | `components/` | Vendored `aic3104` + `respeaker_xvf3800` C++ components |

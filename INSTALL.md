@@ -288,6 +288,10 @@ dual-homed or the network blocks multicast), just add it manually by IP.
 Expected behaviour: LED ring solid green while playing (brightness follows
 volume), dim blue breathing while idle; **Microphone mute** turns the mics off.
 
+![Music Assistant playing to the reSpeaker 44mm](screenshot.jpg)
+
+*Music Assistant playing a SomaFM station to **reSpeaker 44mm** over Sendspin.*
+
 **Network requirements:** the board and the Music Assistant host must be on
 the same LAN/VLAN with mDNS allowed, TCP **8928** reachable on the board (and
 TCP **8927** on the MA server for clients that connect to MA). If the HA/MA
