@@ -6,10 +6,15 @@ speaker using **Sendspin**, the synchronised multi-room protocol in MA.
 
 Music only. The wake-word / TTS variant is phase 2 (see the bottom).
 
+📖 **New here? Follow the step-by-step [INSTALL.md](INSTALL.md)** — hardware,
+the required 48 kHz XVF3800 firmware, ESPHome flashing, Home Assistant and
+Music Assistant setup, multi-room and troubleshooting.
+
 ## Files
 
 | File | Purpose |
 | --- | --- |
+| `INSTALL.md` | Complete installation guide (start here) |
 | `respk44-media-player.yaml` | Device configuration (single file, no packages) |
 | `respk44-media-player-pi.yaml` | Same config for the HA ESPHome add-on: components pulled from GitHub, credentials inline as `CHANGE_ME` placeholders, no `components/` to copy |
 | `components/` | Vendored `aic3104` + `respeaker_xvf3800` C++ components |
@@ -161,3 +166,5 @@ The music player, mixer, AIC3104 and LED logic above are reused unchanged.
 * [Seeed 44 mm repo (firmware + host control)](https://github.com/respeaker/reSpeaker_XVF3800_4MIC_44mm)
 * [formatBCE Respeaker ESPHome integration](https://github.com/formatBCE/Respeaker-ESPHome-integration)
 * [ESPHome sendspin](https://esphome.io/components/sendspin/) · [speaker_source](https://esphome.io/components/media_player/speaker_source/)
+
+#HomeAssistant #ESPHome #MusicAssistant #Sendspin #reSpeaker #XVF3800 #XIAO #ESP32S3 #ESP32 #MultiRoomAudio #SmartHome #HomeAutomation #OpenSource #IoT #VoiceHardware #RaspberryPi
